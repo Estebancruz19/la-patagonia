@@ -63,7 +63,6 @@
   .close__word { font-size: clamp(40px, 10vw, 144px); line-height: 1.2; white-space: nowrap; overflow: visible; }
   .footer__address { font: var(--display-weight) 32px/40px var(--font-display); font-style: normal; margin: 0; }
   .credits > summary::after { content: "Ver créditos"; }
-  @media (min-width: 640px) and (max-width: 1023px) { #postres { --h: 2; } }
   @media (max-width: 639px) {
     #platos .pl-photo > img { aspect-ratio: 16 / 9; width: 100%; height: auto; }
     .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -207,7 +206,7 @@
     </div>
   </section>
 
-  <section class="section" id="postres" aria-labelledby="postres-h" style="--hm: 2">
+  <section class="section" id="postres" aria-labelledby="postres-h">
     <div class="wrap grid grid--top">
       <div class="span-6">
         <h2 id="postres-h">Menú de postres y bebidas</h2>
